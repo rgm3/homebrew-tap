@@ -4,21 +4,21 @@ cask "fractty" do
 
   on_macos do
     on_arm do
-      sha256 "459c2ef1bdc5d921743c665e287a2f594a45682a89683ed80d2faad6a3f008cd"
+      sha256 "0fc1c85295571dc02051ee41ca8cb560d9b4ef97dd7dfe246bbdcba746d1434c"
       url "https://github.com/rgm3/fractty/releases/download/v#{version}/fractty_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "85c48e8375e3f80009df493db9bca38854998ac31dd72e76b3e2584b0cc0eee9"
+      sha256 "2bc1467dcef8a94f336a6715b280afd9af9c0dc1ab1213163be91a6bff641129"
       url "https://github.com/rgm3/fractty/releases/download/v#{version}/fractty_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "646e83f8ff48cfbb749bb9f2753eec07d295053c2a4479c73d1b2a6965af40dd"
+      sha256 "965ea83ded3f7b2d33231074c5db3468221087a1635471cc8dc1e550e33f3535"
       url "https://github.com/rgm3/fractty/releases/download/v#{version}/fractty_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ee92182f29f56fd856b48034ec14c01d470695becf10e1d0e967a391a9313ffa"
+      sha256 "b796c461176393b3b3ab5a60b0783ca8a463027fc6c62e06e7339364304367d9"
       url "https://github.com/rgm3/fractty/releases/download/v#{version}/fractty_#{version}_linux_amd64.tar.gz"
     end
   end
